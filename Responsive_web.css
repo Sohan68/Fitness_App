@@ -24,8 +24,6 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0;
-  /* justify-content: space-between; */
-  /* align-items: center; */
 }
 .bg {
   background-color: rgba(230, 83, 60, 1);
@@ -156,7 +154,7 @@ h3,
 h1 {
   color: white;
 }
-.section-1 {
+.main-section {
   width: 100%;
   padding: 45px 0px;
 }
@@ -181,11 +179,11 @@ h1 {
   justify-content: center;
   align-items: center;
 }
-.section-1 p {
+.main-section p {
   max-width: 600px;
-  text-align: justify;
+  /* text-align: justify; */
   text-justify: inter-word;
-  hyphens: auto;
+  /* hyphens: auto; */
 }
 .section-2 {
   width: 78%;
@@ -201,40 +199,118 @@ h1 {
   padding: 30px;
   background-size: contain;
 }
-/* .img {
-  background-size: contain;
-} */
+
 .section-img {
-  width: calc(100%-0px);
-  padding: 2% 40%;
+  width: 80%;
+  /* padding: 10%; */
+}
+.white {
+  color: white;
 }
 .sec-img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  margin-bottom: -108px;
 }
-.img-1 {
-  width: 300px;
-  height: 200px;
+
+.sec-img img {
+  width: 100%;
+  height: 250px;
+  display: block;
 }
-.img-2 {
-  width: 600px;
-  height: 200px;
-  margin-left: 0;
+
+.img-i {
+  max-width: 200px;
+  position: relative;
+  left: 5%;
+  bottom: 30%;
 }
-.img-3 {
-  width: 300px;
-  height: 200px;
+
+.img-ii {
+  max-width: 200px;
+  position: relative;
+  left: 5%;
+  bottom: 65%;
 }
-.img-4 {
-  width: 500px;
-  height: 200px;
+
+.img-iii {
+  max-width: 200px;
+  position: relative;
+  left: 5%;
+  bottom: 30%;
 }
-.img-5 {
-  width: 300px;
-  height: 200px;
+
+.img-iv {
+  max-width: 135px;
+  position: relative;
+  left: 35%;
+  bottom: 65%;
 }
-.img-6 {
-  width: 400px;
-  height: 200px;
+
+.img-v {
+  max-width: 200px;
+  position: relative;
+  left: 10%;
+  bottom: 20%;
+}
+.img-vi {
+  max-width: 200px;
+  position: relative;
+  left: 5%;
+  bottom: 30%;
+}
+
+.bmi-calculator h1 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+.bmi-calculator {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin: 80px 0px;
+  padding: 50px 0px;
+  border-radius: 5px;
+  background-color: rgb(42, 41, 41);
+}
+/* .bmi {
+  margin-left: 100px;
+} */
+.section-4-hed {
+  margin-top: 50px;
+}
+table {
+  margin: 50px 0px;
+}
+table td {
+  color: lightgray;
+}
+th {
+  color: white;
+}
+::placeholder,
+select {
+  color: rgba(208, 205, 205, 0.7);
+}
+input,
+select {
+  background-color: rgba(76, 75, 75, 0.7);
+  width: 250px;
+  padding: 8px 16px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  margin: 4px;
+}
+.pxs {
+  width: 285px;
+}
+.px {
+  width: 587px;
+}
+.btn-4 {
+  margin: 15px 8px;
+  border-radius: 20px;
+  padding: 15px 50px;
 }

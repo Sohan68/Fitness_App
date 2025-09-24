@@ -102,12 +102,60 @@
     align-items: center;
   }
   .img img {
-    width: 270px;
+    width: 260px;
     height: auto;
+  }
+  /* .img {
+    width: 50%;
+    margin-left: -80px;
+  } */
+  .imgs-3,
+  .imgs-6 {
+    display: none;
+  }
+  .section-img {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
   }
   /* .img {
     background-size: contain;
   } */
+  .bmi-calculator {
+    display: flex;
+    flex-direction: column;
+    width: calc(100%-0px);
+    position: relative;
+    /* padding-left: 20px; */
+    /* margin-left: 0px; */
+    background-color: rgb(42, 41, 41);
+  }
+
+  input,
+  select {
+    background-color: rgba(76, 75, 75, 0.7);
+    width: 125px;
+    padding: 10px 6px;
+    font-size: 1rem;
+    margin-left: -5px;
+  }
+  .pxs {
+    width: 140px;
+  }
+  .px {
+    width: 285px;
+    margin-left: -2px;
+  }
+  .img-iv {
+    width: 150px;
+    left: 35%;
+  }
+  .table,
+  .bmi {
+    margin-left: 20px;
+  }
+  .bmi-hed {
+    width: 90%;
+  }
 }
 
 /* tablate */
@@ -172,5 +220,11 @@
   }
   .sec-hed {
     width: 80%;
+  }
+  .bmi-calculator {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: calc(100%-0px);
   }
 }
