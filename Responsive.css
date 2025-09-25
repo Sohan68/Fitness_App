@@ -156,6 +156,36 @@
   .bmi-hed {
     width: 90%;
   }
+  .sec-5-hed {
+    margin-top: -40px;
+    padding: 0 30px;
+    hyphens: auto;
+  }
+  .sections-img {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .img img {
+    width: 260px;
+    height: 260px;
+    margin: 0px 15px;
+  }
+  .imgs {
+    height: 280px;
+  }
+  .sec-6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: -25px 0%;
+  }
+  .hed-6 {
+    margin: 10px 10%;
+  }
+  .navber {
+    padding: 0px;
+  }
 }
 
 /* tablate */
@@ -221,10 +251,26 @@
   .sec-hed {
     width: 80%;
   }
+  .white {
+    width: 180px;
+  }
   .bmi-calculator {
     display: flex;
     flex-direction: column;
     justify-content: start;
     width: calc(100%-0px);
+  }
+  .img img {
+    width: 220px;
+    height: 230px;
+    border-radius: 40px;
+    padding: 10px 12px;
+    background-size: contain;
+  }
+  .imgs {
+    height: 300px;
+  }
+  .hed-6 {
+    margin-left: 13%;
   }
 }

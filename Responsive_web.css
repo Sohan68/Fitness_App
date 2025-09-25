@@ -196,7 +196,7 @@ h1 {
   width: 350px;
   height: 300px;
   border-radius: 40px;
-  padding: 30px;
+  padding: 0px 15px;
   background-size: contain;
 }
 
@@ -222,21 +222,21 @@ h1 {
 .img-i {
   max-width: 200px;
   position: relative;
-  left: 5%;
+  left: 15%;
   bottom: 30%;
 }
 
 .img-ii {
   max-width: 200px;
   position: relative;
-  left: 5%;
+  left: 10%;
   bottom: 65%;
 }
 
 .img-iii {
   max-width: 200px;
   position: relative;
-  left: 5%;
+  left: 15%;
   bottom: 30%;
 }
 
@@ -244,19 +244,19 @@ h1 {
   max-width: 135px;
   position: relative;
   left: 35%;
-  bottom: 65%;
+  bottom: 50%;
 }
 
 .img-v {
   max-width: 200px;
   position: relative;
-  left: 10%;
-  bottom: 20%;
+  left: 15%;
+  bottom: 30%;
 }
 .img-vi {
   max-width: 200px;
   position: relative;
-  left: 5%;
+  left: 15%;
   bottom: 30%;
 }
 
@@ -313,4 +313,50 @@ select {
   margin: 15px 8px;
   border-radius: 20px;
   padding: 15px 50px;
+}
+.imgs {
+  height: 330px;
+}
+.section-6 {
+  width: 100%;
+  background-color: rgb(42, 41, 41);
+  display: flex;
+  flex-direction: column;
+}
+.display-flex-4 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.hed-6 {
+  margin: 10px 19%;
+}
+.hed-6 h1 {
+  font-size: 4rem;
+}
+.last {
+  width: calc(100%-0px);
+  margin-left: -80%;
+  font-size: 2rem;
+}
+
+.footer-links li {
+  list-style: none;
+  margin-left: 30px;
+}
+.footer-links li a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 1);
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+hr {
+  border: 1px solid lightgray;
+  width: 99%;
+  opacity: 0.4;
+}
+.footer {
+  width: calc(100%-0px);
+  font-size: 1.2rem;
 }
