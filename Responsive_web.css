@@ -337,7 +337,7 @@ select {
 }
 .last {
   width: calc(100%-0px);
-  margin-left: -80%;
+  margin-left: -25%;
   font-size: 2rem;
 }
 
