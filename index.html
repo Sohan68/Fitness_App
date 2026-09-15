@@ -235,46 +235,43 @@
                   </tr>
                 </table>
               </div>
-              <div class="bmi">
-                <div class="bmi-hed">
-                  <h1>Calculate Your BMI</h1>
-                  <p class="light-gray">
-                    A BMI calculator helps you find out if you are at a healthy
-                    weight for your height.
-                  </p>
+              <!-- bmi calculate  -->
+              <div class="calculate">
+                <h1>BMI Calculator</h1>
+                <div class="bmi-calculator">
+                  <form id="bmi-form" class="bmi-formm">
+                    <label for="height">Height (cm)</label>
+                    <input
+                      type="number"
+                      id="height"
+                      name="height"
+                      placeholder="Enter your height"
+                      min="1"
+                      required
+                    />
+                    <br />
+                    <label for="weight">Weight (kg)</label>
+                    <input
+                      type="number"
+                      id="weight"
+                      name="weight"
+                      placeholder="Enter your weight"
+                      min="1"
+                      step="0.1"
+                      required
+                    />
+                    <br />
+                    <button type="submit" class="btn">Calculate BMI</button>
+                  </form>
                 </div>
-                <form action="">
-                  <label for="height"></label>
-                  <input
-                    type="text"
-                    id="height"
-                    name="height"
-                    placeholder="Height/cm"
-                  />
-                  <label for="Weight"></label>
-                  <input
-                    type="text"
-                    id="weight"
-                    name="weight"
-                    placeholder="Height/cm"
-                  />
-                  <br />
-                  <label for="age"></label>
-                  <input type="text" id="age" name="age" placeholder="Age" />
-                  <select class="pxs" name="sex" id="sex">
-                    <option value="male">male</option>
-                    <option value="female">female</option>
-                  </select>
-                  <br />
-                  <select class="px" name="select an activity sector" id="sex">
-                    <option value="select">select an activity factor</option>
-                    <option value="select" selected>
-                      select an activity factor
-                    </option>
-                  </select>
-                  <br />
-                  <button class="btn btn-4">Calculate</button>
-                </form>
+                <div id="bmi-result">
+                  <h2>
+                    Your BMI:
+                    <span id="bmi-value">--</span>
+                  </h2>
+
+                  <p id="bmi-status"></p>
+                </div>
               </div>
             </div>
             <!-- section-5 -->

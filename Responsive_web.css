@@ -360,3 +360,57 @@ hr {
   width: calc(100%-0px);
   font-size: 1.2rem;
 }
+.calculate {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#bmi-form label {
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+#bmi-form input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  outline: none;
+  background-color: #3a3a3a;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+#bmi-form input::placeholder {
+  color: #aaa;
+}
+
+#bmi-form input {
+  border-color: #e6533c;
+  box-shadow: 0 0 0 2px rgba(230, 83, 60, 0.2);
+}
+.btn {
+  width: 100%;
+  padding: 14px 20px;
+  margin-top: 15px;
+  border: none;
+}
+.calculate h1,
+.calculate h2,
+.calculate p,
+.calculate label {
+  color: white;
+}
+
+.calculate #bmi-value {
+  color: #e6533c;
+}
+
+.calculate #bmi-status {
+  color: white;
+}
+.calculate > .bmi-calculator {
+  margin: 10px 0;
+}
